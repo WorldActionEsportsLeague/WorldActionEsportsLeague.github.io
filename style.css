@@ -357,3 +357,34 @@ footer a {
     align-items: flex-start;
   }
 }
+/* Contact page social links */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  margin-top: 24px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.social-links svg {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+
+.social-links a:hover {
+  color: var(--green);
+}
+
+.social-links a:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
